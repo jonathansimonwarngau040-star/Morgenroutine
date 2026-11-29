@@ -33,11 +33,14 @@ jobs:
           name: Morgenroutine-APK
           path: Morgenroutine.apk
 
-      - name: Release mit APK veröffentlichen (nur main)
-        if: github.ref == 'refs/heads/main'
+      # Jede gebaute Version als Release, damit es einen festen Download-Link gibt:
+      # https://github.com/<owner>/<repo>/releases/latest/download/Morgenroutine.apk
+      - name: Release mit APK veröffentlichen
+        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/claude/')
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v0.1.${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
           name: Morgenroutine 0.1.${{ github.run_number }}
           files: Morgenroutine.apk
           make_latest: true
