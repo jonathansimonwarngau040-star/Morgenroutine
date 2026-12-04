@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Eigenes, schlichtes Einhorn auf einer Blumenwiese in ruhigen Pastelltönen (verschlafen, mit geschlossenem Auge). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Hintergrund-Sonne -->
+    <path
+        android:fillColor="#FFF1DCC8"
+        android:pathData="M100,100 m-82,0 a82,82 0 1,0 164,0 a82,82 0 1,0 -164,0" />
+
+    <!-- Mähne hinten -->
+    <path
+        android:fillColor="#FFC9BCDB"
+        android:pathData="M100,68 C78,56 58,70 60,92 C48,106 50,126 58,138 C46,152 50,172 58,186 L82,186 C74,166 72,146 76,128 C78,106 86,86 100,68 Z" />
+    <path
+        android:fillColor="#FFE9C3C2"
+        android:pathData="M102,70 C88,66 76,78 78,96 C70,110 72,128 78,140 C70,154 72,172 80,186 L94,186 C86,166 86,148 88,130 C90,110 94,88 102,70 Z" />
+
+    <!-- Kopf und Hals -->
+    <path
+        android:fillColor="#FFFCF8F1"
+        android:strokeColor="#FFC8B8A6"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M84,190 C82,154 86,124 96,100 C102,84 110,74 120,74 C134,74 146,92 156,108 C162,118 158,131 148,131 C138,131 128,127 120,129 C114,142 114,166 118,190 Z" />
+
+    <!-- Ohr -->
+    <path
+        android:fillColor="#FFFCF8F1"
+        android:strokeColor="#FFC8B8A6"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M104,80 L98,54 L114,74 Z" />
+
+    <!-- Horn -->
+    <path
+        android:fillColor="#FFEBCF97"
+        android:strokeColor="#FFCFAE72"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M114,76 L136,28 L126,80 Z" />
+    <path
+        android:strokeColor="#FFCFAE72"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M119,66 L129,62 M123,54 L131,51 M127,43 L133,41" />
+
+    <!-- Mähnen-Strähne vorne -->
+    <path
+        android:fillColor="#FFB7CDC3"
+        android:pathData="M110,74 C98,72 92,82 94,94 C98,88 104,84 112,84 Z" />
+
+    <!-- Wange -->
+    <path
+        android:fillColor="#66E6A9A0"
+        android:pathData="M138,112 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+
+    <!-- geschlossenes, verschlafenes Auge -->
+    <path
+        android:strokeColor="#FF5E6668"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M124,96 Q130,101 137,96" />
+
+    <!-- Nüster -->
+    <path
+        android:fillColor="#FFB9A99A"
+        android:pathData="M151,119 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+
+    <!-- Wiese -->
+    <path
+        android:fillColor="#FFC5D6C4"
+        android:pathData="M0,170 C40,154 80,160 112,166 C148,172 176,158 200,160 L200,200 L0,200 Z" />
+    <path
+        android:fillColor="#FFA9C2AE"
+        android:pathData="M0,182 C34,172 70,176 104,180 C140,184 170,174 200,176 L200,200 L0,200 Z" />
+    <!-- Grashalme -->
+    <path
+        android:strokeColor="#FF8DAA94"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M20,176 L18,166 M26,176 L28,165 M150,174 L148,163 M156,174 L159,164 M98,184 L96,174 M180,178 L182,168" />
+    <!-- Blumen: Stiele -->
+    <path
+        android:strokeColor="#FF7E9C86"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M36,186 L36,170 M64,190 L64,176 M140,188 L140,172 M172,190 L172,178 M14,192 L14,182" />
+    <!-- Blüten (Tonrosa, Lavendel, Butter) -->
+    <path
+        android:fillColor="#FFE9BFC0"
+        android:pathData="M36,166 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 M140,168 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#FFC9BCDB"
+        android:pathData="M64,172 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 M172,174 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <path
+        android:fillColor="#FFF0DDA6"
+        android:pathData="M14,179 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Blütenmitten -->
+    <path
+        android:fillColor="#FFE3C27E"
+        android:pathData="M36,166 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0 M140,168 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0 M64,172 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 M172,174 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+    <path
+        android:fillColor="#FFD9A9A0"
+        android:pathData="M14,179 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+
+    <!-- kleine Funkelsterne -->
+    <path
+        android:fillColor="#FFD9BF8C"
+        android:pathData="M158,52 L161,59 L168,62 L161,65 L158,72 L155,65 L148,62 L155,59 Z" />
+    <path
+        android:fillColor="#FFC9BCDB"
+        android:pathData="M44,58 L46,62 L50,64 L46,66 L44,70 L42,66 L38,64 L42,62 Z" />
+</vector>

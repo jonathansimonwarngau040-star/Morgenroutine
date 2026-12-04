@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- aufgehende Sonne -->
+    <path
+        android:fillColor="#FFD49A78"
+        android:pathData="M36,62 A18,18 0 0,1 72,62 Z" />
+    <!-- Horizont -->
+    <path
+        android:fillColor="#FF6F8F86"
+        android:pathData="M30,64 H78 V67.5 H30 Z" />
+    <path
+        android:fillColor="#FF9DB3AC"
+        android:pathData="M40,71 H68 V74 H40 Z" />
+</vector>
